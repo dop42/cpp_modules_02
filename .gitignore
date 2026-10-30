@@ -1,0 +1,34 @@
+# Local settings
+.vscode/
+.idea/
+.agents/
+.aws/
+.DS_Store
+*~
+*.swp
+*.swo
+
+# Compilation and debugging artifacts
+obj/
+*.o
+*.d
+*.dSYM/
+a.out
+core
+core.[0-9]*
+*.log
+
+# Python test caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Exercise executables
+/ex00/fixed
+/ex01/fixed
+/ex02/fixed
+
+# Local test suite
+/tests/
